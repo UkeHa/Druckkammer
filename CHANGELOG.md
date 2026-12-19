@@ -5,6 +5,23 @@ Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1
 
 ---
 
+## [Unreleased]
+
+### Geändert (Changed)
+- NuGet-Pakete aktualisiert:
+  - `Druckkammer.Web`:
+    - `Microsoft.AspNetCore.Authentication.OpenIdConnect` (`11.0.0` → `11.0.1`)
+    - `Microsoft.AspNetCore.Identity.EntityFrameworkCore` (`11.0.0` → `11.0.1`)
+    - `Microsoft.EntityFrameworkCore.Sqlite` (`11.0.0` → `11.0.1`)
+    - `MudBlazor` (`9.14.0` → `9.16.0`)
+    - `QRCoder` (`1.8.1` → `1.10.0`)
+  - `Druckkammer.Tests`:
+    - `coverlet.collector` (`6.0.4` → `10.1.1`)
+    - `Microsoft.NET.Test.Sdk` (`17.14.1` → `18.13.0`)
+    - `xunit.runner.visualstudio` (`3.1.5` → `4.0.2`)
+
+---
+
 ## [0.3.0] – 2026-11-18
 
 ### Hinzugefügt (Added)
