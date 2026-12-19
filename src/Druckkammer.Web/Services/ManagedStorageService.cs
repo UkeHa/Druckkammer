@@ -504,10 +504,7 @@ public partial class ManagedStorageService
         {
             using var scope = _scopeFactory.CreateScope();
             var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
-            string escapedPath = tempBackupFile.Replace("'", "''");
-#pragma warning disable EF1002
-            await db.Database.ExecuteSqlRawAsync(string.Concat("VACUUM INTO '", escapedPath, "';"));
-#pragma warning restore EF1002
+            await db.Database.ExecuteSqlAsync($"VACUUM INTO {tempBackupFile};");
             return await File.ReadAllBytesAsync(tempBackupFile);
         }
         finally

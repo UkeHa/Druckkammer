@@ -20,6 +20,10 @@ Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1
     - `Microsoft.NET.Test.Sdk` (`17.14.1` → `18.13.0`)
     - `xunit.runner.visualstudio` (`3.1.5` → `4.0.2`)
 
+### Behoben (Fixed)
+- Transitive Sicherheitswarnung `NU1903` ([GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg)) durch explizites Anheben von `Microsoft.Bcl.Cryptography` auf `11.0.1` in `Druckkammer.Web.csproj` behoben.
+- EF-Core-Analyzer-Warnung `EF1003` in `ManagedStorageService.CreateSqliteBackupBytesAsync` durch Umstellung auf parametrisiertes `ExecuteSqlAsync($"VACUUM INTO {tempBackupFile};")` behoben.
+
 ---
 
 ## [0.3.0] – 2026-11-18
